@@ -29,7 +29,8 @@ Research Project/
 │   ├── 00_Archive/
 │   ├── 01_Table/
 │   ├── 02_Figures/
-│   └── 03_Raw_Research/
+│   ├── 03_Raw_Research/
+│   └── 04_Manuscript_Preparation/
 └── 04_Submission/
     └── 00_Archive/
 ```
@@ -92,7 +93,7 @@ This utility may be useful for:
 
 ## Version
 
-**Current release:** v1.2.0
+**Current release:** v1.3.0
 
 See the [Releases](../../releases) page for available versions and updates.
 

@@ -44,6 +44,7 @@ function New-ProjectStructure($root) {
     New-Item -ItemType Directory -Path (Join-Path $outputPath '01_Table') -Force -ErrorAction Stop | Out-Null
     New-Item -ItemType Directory -Path (Join-Path $outputPath '02_Figures') -Force -ErrorAction Stop | Out-Null
     New-Item -ItemType Directory -Path (Join-Path $outputPath '03_Raw_Research') -Force -ErrorAction Stop | Out-Null
+    New-Item -ItemType Directory -Path (Join-Path $outputPath '04_Manuscript_Preparation') -Force -ErrorAction Stop | Out-Null
 }
 
 # ---------------- Build the pop-up form ----------------
@@ -156,7 +157,8 @@ $structure = @(
     "   ├── 00_Archive/",
     "   ├── 01_Table/",
     "   ├── 02_Figures/",
-    "   └── 03_Raw_Research/",
+    "   ├── 03_Raw_Research/",
+    "   └── 04_Manuscript_Preparation/",
     "04_Submission/",
     "   └── 00_Archive/"
 )
